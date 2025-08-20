@@ -1,0 +1,12 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#6526
+    [34mid[39m: [35m5[39m,
+    [34mname[39m: "[32mGuru[39m",
+    [34memail[39m: "[32mguru@sekolah.com[39m",
+    [34memail_verified_at[39m: [36mnull[39m,
+    #[33mpassword[39m: "[32m$2y$12$VXf0hGHsGnTuzAH9k63WWuq4jlCx0eUL0VuIKaefe50c9DrlWda9G[39m",
+    [34mrole[39m: "[32mguru[39m",
+    #[33mremember_token[39m: [36mnull[39m,
+    [34mcreated_at[39m: "[32m2025-08-18 06:00:19[39m",
+    [34mupdated_at[39m: "[32m2025-08-18 06:00:19[39m",
+  }
+
