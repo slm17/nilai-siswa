@@ -16,7 +16,7 @@ class SiswaController extends Controller
 
     public function create()
     {
-        $kelas = Kelas::orderBy('tingkat')->orderBy('nama')->get();
+        $kelas = Kelas::orderBy('nama')->get();
         return view('admin.siswa.create', compact('kelas'));
     }
 
@@ -58,7 +58,7 @@ class SiswaController extends Controller
 
     public function edit(Siswa $siswa)
     {
-        $kelas = Kelas::orderBy('tingkat')->orderBy('nama')->get();
+        $kelas = Kelas::orderBy('nama')->get();
         return view('admin.siswa.edit', compact('siswa', 'kelas'));
     }
 

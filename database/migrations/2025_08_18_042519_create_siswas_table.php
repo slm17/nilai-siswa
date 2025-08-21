@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
 
             // relasi ke users
-            $table->foreignId('user_id')->constrained('users')->cascadeOnDelete();
+            // $table->foreignId('user_id')->constrained('users')->cascadeOnDelete();
 
             $table->string('nis')->unique();
             $table->string('nama');

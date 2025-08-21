@@ -18,7 +18,7 @@ class PengajarController extends Controller
         return view('admin.pengajar.create', [
             'guru'   => \App\Models\Guru::orderBy('nama')->get(),
             'mapel'  => \App\Models\Mapel::orderBy('nama')->get(),
-            'kelas'  => \App\Models\Kelas::orderBy('tingkat')->orderBy('nama')->get(),
+            'kelas' => \App\Models\Kelas::orderBy('nama')->get(),
             'tahun'  => \App\Models\TahunAjaran::orderByDesc('aktif')->orderByDesc('id')->get(),
         ]);
     }
@@ -47,7 +47,7 @@ class PengajarController extends Controller
             'item'  => $pengajar->load('guru', 'mapel', 'kelas', 'tahun'),
             'guru'  => \App\Models\Guru::orderBy('nama')->get(),
             'mapel' => \App\Models\Mapel::orderBy('nama')->get(),
-            'kelas' => \App\Models\Kelas::orderBy('tingkat')->orderBy('nama')->get(),
+            'kelas' => \App\Models\Kelas::orderBy('nama')->get(),
             'tahun' => \App\Models\TahunAjaran::orderByDesc('aktif')->orderByDesc('id')->get(),
         ]);
     }

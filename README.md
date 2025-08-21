@@ -1,61 +1,267 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 📚 Aplikasi Pengelolaan Nilai Siswa
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<div align="center">
 
-## About Laravel
+[![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://mysql.com)
+[![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+**Sistem manajemen nilai siswa modern berbasis Laravel dengan fitur lengkap untuk sekolah**
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+[Instalasi](#-instalasi) • [Fitur](#-fitur-utama) • [Penggunaan](#-penggunaan) • [Kontribusi](#-kontribusi)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+</div>
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 🎯 Tentang Project
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+Aplikasi Pengelolaan Nilai Siswa adalah sistem manajemen sekolah yang dirancang untuk memudahkan administrasi akademik. Dibangun dengan teknologi modern menggunakan **Laravel 12**, **PHP 8.2+**, **MySQL 8**, dan **Vite**, aplikasi ini menyediakan solusi terintegrasi untuk pengelolaan data siswa, guru, kelas, mata pelajaran, serta pengolahan nilai dan rapor.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✨ Fitur Utama
 
-## Laravel Sponsors
+### 🔐 **Autentikasi & Otorisasi**
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+-   **Multi-role authentication** (Admin, Guru, Siswa)
+-   **Role-based access control** dengan middleware Laravel
+-   **Secure password hashing** dan session management
 
-### Premium Partners
+### 📊 **Dashboard Interaktif**
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+-   **Admin Dashboard**: Statistik lengkap siswa, guru, nilai, dan trend akademik
+-   **Guru Dashboard**: Manajemen kelas dan mata pelajaran yang diajar
+-   **Siswa Dashboard**: Akses nilai pribadi dan riwayat akademik
 
-## Contributing
+### 🗂️ **Manajemen Data Master**
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+-   ✅ **CRUD Kelas** - Kelola data kelas dengan mudah
+-   ✅ **CRUD Siswa** - Manajemen profil dan data siswa lengkap
+-   ✅ **CRUD Guru** - Administrasi data pengajar
+-   ✅ **CRUD Mata Pelajaran** - Katalog mata pelajaran sekolah
+-   ✅ **CRUD Tahun Ajaran** - Pengaturan periode akademik
+-   ✅ **Manajemen Pengajar** - Relasi guru, kelas, mapel, dan tahun ajaran
 
-## Code of Conduct
+### 📝 **Sistem Penilaian**
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+-   **Input nilai multi-komponen** (Tugas, UTS, UAS)
+-   **Perhitungan otomatis** nilai akhir dengan bobot terukur
+-   **Validasi duplikasi** untuk mencegah nilai ganda
+-   **Riwayat penilaian** yang dapat dilacak
 
-## Security Vulnerabilities
+### 📄 **Laporan & Dokumentasi**
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+-   **Rekap nilai** per kelas, mata pelajaran, dan tahun ajaran
+-   **Export rapor siswa** dalam format PDF berkualitas tinggi
+-   **Analytics dashboard** untuk monitoring performa akademik
 
-## License
+### 👥 **User Management**
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+-   **Password reset** oleh administrator
+-   **Force password change** pada login pertama
+-   **User activity logging** untuk audit trail
+
+---
+
+## 🛠️ Teknologi Stack
+
+| Kategori            | Teknologi | Versi  |
+| ------------------- | --------- | ------ |
+| **Backend**         | Laravel   | 12.x   |
+| **Language**        | PHP       | 8.4+   |
+| **Database**        | MySQL     | 8.0    |
+| **Frontend Build**  | Vite      | Latest |
+| **Package Manager** | Composer  | 2.x    |
+| **Node Runtime**    | Node.js   | 22+    |
+
+---
+
+## 📋 Prasyarat
+
+Sebelum memulai instalasi, pastikan sistem Anda memiliki:
+
+-   ✅ [**PHP 8.2+**](https://www.php.net/downloads) dengan ekstensi yang diperlukan
+-   ✅ [**Composer 2.x**](https://getcomposer.org/download/) untuk dependency management
+-   ✅ [**Node.js v20+**](https://nodejs.org/) dan npm untuk frontend assets
+-   ✅ [**MySQL 8**](https://dev.mysql.com/downloads/) atau Docker container
+-   ✅ [**Git**](https://git-scm.com/) (opsional, untuk version control)
+
+---
+
+## ⚡ Instalasi
+
+### 1️⃣ **Setup Database**
+
+Buat database baru di MySQL:
+
+```sql
+CREATE DATABASE laravel CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+```
+
+**Atau menggunakan Docker:**
+
+```bash
+docker run -d --name mysql-container \
+  -e MYSQL_ROOT_PASSWORD=Password123! \
+  -e MYSQL_DATABASE=laravel \
+  -p 3306:3306 \
+  mysql:8
+```
+
+### 2️⃣ **Konfigurasi Environment**
+
+```bash
+# Salin dan edit file environment
+cp .env.example .env
+```
+
+Edit konfigurasi database di `.env`:
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=laravel
+DB_USERNAME=root
+DB_PASSWORD=Password123!
+```
+
+### 3️⃣ **Instalasi Dependencies**
+
+```bash
+# Generate application key
+php artisan key:generate
+
+# Install PHP dependencies
+composer install
+
+# Install Node.js dependencies
+npm install
+
+# Create storage symbolic link (opsional)
+php artisan storage:link
+```
+
+### 4️⃣ **Database Migration**
+
+```bash
+# Jalankan migrasi database
+php artisan migrate:fresh
+```
+
+### 5️⃣ **Buat Akun Administrator**
+
+```bash
+php artisan tinker
+```
+
+Di dalam Tinker, jalankan:
+
+```php
+use App\Models\User;
+use Illuminate\Support\Facades\Hash;
+
+User::create([
+    'name' => 'Administrator',
+    'email' => 'admin@sekolah.com',
+    'password' => Hash::make('Password123!'),
+    'role' => 'admin',
+]);
+
+exit
+```
+
+---
+
+## 🚀 Menjalankan Aplikasi
+
+### Development Mode
+
+**Terminal 1** - Laravel Development Server:
+
+```bash
+npm run dev
+# Akses: http://127.0.0.1:8000
+```
+
+---
+
+## 🔑 Akses Pertama
+
+Setelah instalasi berhasil, login dengan kredensial berikut:
+
+```
+Email: admin@sekolah.com
+Password: Password123!
+```
+
+> ⚠️ **Penting**: Segera ubah password default setelah login pertama untuk keamanan.
+
+---
+
+## 📖 Penggunaan
+
+### Untuk Administrator
+
+1. **Login** ke dashboard admin
+2. **Setup data master**: buat kelas, mata pelajaran, tahun ajaran
+3. **Tambah guru dan siswa** ke dalam sistem
+4. **Assign guru** ke kelas dan mata pelajaran
+5. **Monitor aktivitas** melalui dashboard analytics
+
+### Untuk Guru
+
+1. **Login** dengan akun guru
+2. **Lihat kelas** yang diajar di dashboard
+3. **Input nilai siswa** untuk setiap mata pelajaran
+4. **Generate laporan** nilai per kelas
+
+### Untuk Siswa
+
+1. **Login** dengan akun siswa
+2. **Lihat nilai** untuk semua mata pelajaran
+3. **Download rapor** dalam format PDF
+4. **Track progress** akademik pribadi
+
+---
+
+## 📚 Cheat Sheet
+
+### Perintah Utama
+
+```bash
+# Setup project baru
+composer install && npm install
+php artisan key:generate
+php artisan migrate:fresh
+
+# Development
+php artisan serve         # Backend server
+npm run dev              # Frontend dev server
+php artisan tinker       # Laravel REPL
+
+# Production
+npm run build            # Build assets
+php artisan optimize     # Optimize for production
+php artisan config:cache # Cache configuration
+```
+
+### Useful Artisan Commands
+
+```bash
+php artisan make:controller ControllerName    # Buat controller
+php artisan make:model ModelName -m           # Buat model + migration
+php artisan make:seeder SeederName            # Buat database seeder
+php artisan migrate:status                    # Cek status migrasi
+php artisan route:list                        # Lihat semua routes
+```
+
+---
+
+<div align="center">
+
+**⭐ Jika project ini membantu, jangan lupa kasih star! ⭐**
+
+Made with ❤️ by [Your Team Name]
+
+</div>

@@ -31,7 +31,7 @@ class NilaiController extends Controller
 
         return view('admin.nilai.index', [
             'list'  => $list,
-            'kelas' => \App\Models\Kelas::orderBy('tingkat')->orderBy('nama')->get(),
+            'kelas' => \App\Models\Kelas::orderBy('nama')->get(),
             'mapel' => \App\Models\Mapel::orderBy('nama')->get(),
             'tahun' => TahunAjaran::orderByDesc('aktif')->orderByDesc('id')->get(),
             'filters' => $request->only(['kelas_id', 'mapel_id', 'tahun_ajaran_id']),
